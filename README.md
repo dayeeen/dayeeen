@@ -1,8 +1,5 @@
 # Welcome to My Repository! 🌟
 
-
-<img height="100%" width="100%" src="https://github.com/dayeeen/dayeeen/assets/88918777/01233459-d933-4436-a754-a0a9ccf3fb07"/>
-
 `Roses are red, violets are blue`
 
 `I love to code, and create something new! 🎨💻✨`
