@@ -32,13 +32,7 @@ Let’s connect and collaborate!
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 <br/>
 
-## 🔥 Github Stats
+<div align="center">
 
-<a href="https://github.com/dayeeen"><img src="http://github-readme-streak-stats.herokuapp.com/?user=daidit&date_format=M%20j%5B%2C%20Y%5D&background=201b1b&border=ffd966&stroke=fbd100&ring=f44336&fire=f44336&currStreakNum=ffd966&sideNums=ffd966&currStreakLabel=ffffff&sideLabels=ffffff&dates=a292bc&card_width=1000"/></a>
-
-
-<!--   GitHub stats graph -->
-### 📈 GitHub Activity Graph:
- [![Github Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dayeeen&theme=github)](https://github.com/dayeeen)
-    
-Thank you for visiting my repository! Feel free to explore my projects and let me know if there's anything I can assist you with. Have a great day! ✨
+<!--x axis divider-->
+![](/assets/images/horizontal-divider-gradient.gif)
